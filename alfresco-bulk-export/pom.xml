@@ -6,7 +6,7 @@
 
     <groupId>org.alfresco.extensions.bulkexport</groupId>
     <artifactId>bulkexport</artifactId>
-    <version>0.8.5</version>
+    <version>1.0.0</version>
     <packaging>jar</packaging>
     <name>Alfresco Bulk Export</name>
     <description>Export data to Bulk Import format.</description>
