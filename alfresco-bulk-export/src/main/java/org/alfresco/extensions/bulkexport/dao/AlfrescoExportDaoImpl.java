@@ -653,10 +653,9 @@ public class AlfrescoExportDaoImpl implements AlfrescoExportDao
         {
             if(obj instanceof Date)
             {
-                //SA 06/27/2023 date format was incorrect  ("yyyy-MM-dd'T'hh:mm:ss.SSSZ")
-                //This produces date that is 12 hours behind the passed date.
-                //Removed SimpleDateFormat with DateTimeFormatter
-                DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss").withZone(ZoneOffset.UTC);
+                // Bulk Import / Alfresco TypeConverter expect ISO-8601 (with 'T'), not "yyyy-MM-dd HH:mm:ss".
+                // Use HH (24h), not hh (12h) — the old "yyyy-MM-dd'T'hh:mm:ss.SSSZ" pattern shifted times by 12h.
+                DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss.SSSX").withZone(ZoneOffset.UTC);
                 Date date = (Date) obj;
                 returnValue = formatter.format(date.toInstant());
             }
