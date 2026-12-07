@@ -301,11 +301,7 @@ public class Engine
     		queryStr = "PATH:\""+path+"//*\" AND +@cm\\:modified:[\""+fromDate+"\" TO \""+toDate+"\"]";
     	}
     	List<NodeRef> nodes = this.dao.getAllNodesForQuery(queryStr, this);
-    	for(NodeRef node : nodes) {
-    		if(this.dao.isNodeIgnored(nodeRef.toString())) {
-    			nodes.remove(node);
-    		}
-    	}
+    	nodes.removeIf(node -> this.dao.isNodeIgnored(node.toString()));
         log.info("findAllNodes (nodeRef, fromDate, toDate) finished. Number of nodes: "+nodes.size());
         totalNodesToExport.set(nodes.size());
         return nodes;

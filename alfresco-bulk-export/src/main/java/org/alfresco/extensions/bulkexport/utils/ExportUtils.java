@@ -53,7 +53,7 @@ public class ExportUtils {
 		sp.setQuery(query);
 		sp.setMaxItems(((maxItems == -1) || (maxItems >= PAGE_SIZE)) ? PAGE_SIZE : maxItems);
 	    sp.addStore(StoreRef.STORE_REF_WORKSPACE_SPACESSTORE);
-		sp.setLanguage(SearchService.LANGUAGE_LUCENE);
+		sp.setLanguage(SearchService.LANGUAGE_FTS_ALFRESCO);
 
 		ResultSet rs = searchService.query(sp);
 		while ((null != rs) && (rs.length() > 0) && keepSearching && !engine.isCancelExport()){

@@ -64,9 +64,7 @@ import org.alfresco.service.namespace.QName;
 import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
 
-import com.ibm.icu.text.SimpleDateFormat;
 import com.google.gson.Gson;
-import org.w3c.dom.Node;
 
 
 /**

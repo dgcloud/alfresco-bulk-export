@@ -10,7 +10,7 @@ A smal detail that need to be mencioned is the fact that file exportion will be 
 Please don't hesitate to contact the project owner if you'd like to contribute!
 
 # Prerequisites #
-Please make sure you are running a version of Alfresco that the tool has been developed for. As of the time of writing, the tool has been tested on alfresco 5.0, it should work on Alfresco v4.0+. The tool uses Java 1.7 features so will not work on versions of alfresco that do not support at least java 1.7.
+Please make sure you are running a version of Alfresco that the tool has been developed for. As of the time of writing, the tool targets **Alfresco Content Services (ACS) 23.x / 25.x** (module.repo.version.min=23.1) and requires **Java 17**. Older Alfresco versions are no longer supported by this build.
 
 # Installation Steps #
 The following steps describe how to download and install the Alfresco Bulk Filesystem Import Tool:

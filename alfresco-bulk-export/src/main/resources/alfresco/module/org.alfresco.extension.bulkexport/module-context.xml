@@ -1,10 +1,13 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<!DOCTYPE beans PUBLIC '-//SPRING//DTD BEAN//EN' 'http://www.springframework.org/dtd/spring-beans.dtd'>
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+          https://www.springframework.org/schema/beans/spring-beans.xsd">
 
-<beans >
-	
-	<!-- Define abstract class to webscript report manager -->
-	<bean id="webscript.org.alfresco.extensions.bulkexport.export.get" class="org.alfresco.extensions.bulkexport.Export" parent="webscript">
-	   <property name="serviceRegistry" ref="ServiceRegistry" />
-	</bean>
+    <!-- Define abstract class to webscript report manager -->
+    <bean id="webscript.org.alfresco.extensions.bulkexport.export.get"
+          class="org.alfresco.extensions.bulkexport.Export"
+          parent="webscript">
+        <property name="serviceRegistry" ref="ServiceRegistry"/>
+    </bean>
 </beans>
